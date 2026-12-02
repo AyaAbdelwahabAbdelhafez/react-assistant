@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Gradio / editors / OS
+.gradio/
+flagged/
+.vscode/
+.idea/
+.DS_Store
