@@ -96,9 +96,7 @@ All settings are optional and go in `.env`.
 react-assistant/
 ├── main.py            # tools, agent, chat logic and Gradio UI
 ├── requirements.txt
-├── .env.example       # template for your API keys
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 
